@@ -1,0 +1,13 @@
+resources:
+  jobs:
+    New_Job_2026_12_10_15_14_21:
+      name: New Job 2026-12-10 15:14:21
+      tasks:
+        - task_key: Sample
+          notebook_task:
+            notebook_path: ../src/notebooks/Sample_YT.ipynb
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
+      parent_path: /Workspace/Users/istefanidis@deloitte.gr
